@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nombre": "computadora",
+        "stock": 30
+    },
+    {
+        "id": 10,
+        "nombre": "pc",
+        "stock": 10
+    },
+    {
+        "id": 20,
+        "nombre": "lolo",
+        "stock": 20
+    }
+]
